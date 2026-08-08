@@ -1,0 +1,17 @@
+{
+  "name": "Chandra Harshitha — Portfolio",
+  "short_name": "Harshitha",
+  "description": "Portfolio of Chandra Harshitha, Software Developer & DevOps Engineer.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#10111f",
+  "theme_color": "#10111f",
+  "icons": [
+    {
+      "src": "assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

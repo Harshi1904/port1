@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chandra Harshitha — Software Developer & DevOps Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Chandra Harshitha, a Computer Science Engineering student and aspiring Software Developer & DevOps Engineer skilled in Python, Docker, CI/CD and Azure DevOps."
+    />
+    <meta name="author" content="Chandra Harshitha" />
+    <link rel="canonical" href="https://harshi1904.github.io/portfolio/" />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Chandra Harshitha — Software Developer & DevOps Engineer" />
+    <meta
+      property="og:description"
+      content="CSE student building reliable software and automating the way it ships. Python, Docker, CI/CD, Azure DevOps."
+    />
+    <meta property="og:image" content="assets/images/harshitha.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Chandra Harshitha — Software Developer & DevOps Engineer" />
+    <meta
+      name="twitter:description"
+      content="CSE student building reliable software and automating the way it ships."
+    />
+    <meta name="twitter:image" content="assets/images/harshitha.jpg" />
+    <meta name="theme-color" content="#10111f" />
+
+    <!-- Favicon / PWA -->
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="manifest.json" />
+
+    <!-- Fonts + Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Chandra Harshitha",
+        "jobTitle": "Software Developer & DevOps Engineer",
+        "email": "mailto:harshichowdary19@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Narasaraopet",
+          "addressRegion": "Andhra Pradesh",
+          "addressCountry": "IN"
+        },
+        "sameAs": [
+          "https://github.com/Harshi1904",
+          "https://linkedin.com/in/Chandra-Harshitha"
+        ]
+      }
+    </script>
+  </head>
+
+  <body>
+    <!-- Loading screen -->
+    <div id="loader"><div class="spinner"></div></div>
+
+    <!-- ================= Navbar ================= -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-inner">
+        <a href="#home" class="brand">Chandra<span class="gradient-text">.</span></a>
+
+        <nav>
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <button class="icon-btn" id="theme-toggle" aria-label="Toggle dark and light mode">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <button class="icon-btn" id="menu-toggle" aria-label="Open menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="mobile-menu glass" id="mobile-menu">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ================= Hero ================= -->
+      <section class="hero" id="home">
+        <canvas id="particles"></canvas>
+        <div class="aurora aurora-1"></div>
+        <div class="aurora aurora-2"></div>
+
+        <div class="container">
+          <div class="hero-grid">
+            <div data-reveal>
+              <span class="badge glass"><i class="dot"></i> Open to internships &amp; entry-level roles</span>
+              <h1>Chandra Harshitha</h1>
+              <p class="typed-line"><span id="typed"></span><span class="caret">|</span></p>
+              <p class="lead">
+                Computer Science Engineering student building reliable software and automating the
+                way it ships.
+              </p>
+              <p class="meta">
+                <i class="fa-solid fa-location-dot" style="color: var(--primary)"></i>
+                Narasaraopet, Palnadu District, Andhra Pradesh, India
+              </p>
+
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="assets/resume/Chandra-Harshitha-Resume.pdf" download>
+                  <i class="fa-solid fa-download"></i> Download Resume
+                </a>
+                <a class="btn btn-ghost" href="#contact">Hire Me <i class="fa-solid fa-arrow-right"></i></a>
+                <a
+                  class="btn btn-link"
+                  href="assets/resume/Chandra-Harshitha-Resume.pdf"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Preview resume</a
+                >
+              </div>
+
+              <div class="socials">
+                <a class="icon-btn lift" href="https://github.com/Harshi1904" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a class="icon-btn lift" href="https://linkedin.com/in/Chandra-Harshitha" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a class="icon-btn lift" href="mailto:harshichowdary19@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+              </div>
+            </div>
+
+            <div data-reveal>
+              <div class="hero-photo">
+                <img
+                  src="assets/images/harshitha.jpg"
+                  alt="Portrait of Chandra Harshitha, software developer and DevOps engineer"
+                  width="768"
+                  height="768"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-4 stats">
+            <div class="glass stat" data-reveal><strong data-count="8.9" data-decimals="1" data-suffix="/10">0</strong><span>CGPA</span></div>
+            <div class="glass stat" data-reveal><strong data-count="2">0</strong><span>Internships</span></div>
+            <div class="glass stat" data-reveal><strong data-count="2" data-suffix="+">0</strong><span>Projects</span></div>
+            <div class="glass stat" data-reveal><strong data-count="3">0</strong><span>Certifications</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= About ================= -->
+      <section id="about">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <span class="eyebrow">About me</span>
+            <h2>Turning ideas into <span class="gradient-text">shipped software</span></h2>
+          </div>
+
+          <div class="grid grid-3">
+            <article class="glass card lift" data-reveal>
+              <div class="icon"><i class="fa-solid fa-code"></i></div>
+              <h3>Software Development</h3>
+              <p>
+                I'm a Computer Science and Engineering undergraduate with a genuine passion for
+                software development and DevOps — writing clean code in C and Python and crafting
+                responsive web interfaces.
+              </p>
+            </article>
+            <article class="glass card lift" data-reveal>
+              <div class="icon"><i class="fa-solid fa-infinity"></i></div>
+              <h3>DevOps &amp; Problem Solving</h3>
+              <p>
+                I like breaking complex requirements into small, testable pieces and automating build
+                and deployment pipelines so releases are fast and predictable.
+              </p>
+            </article>
+            <article class="glass card lift" data-reveal>
+              <div class="icon"><i class="fa-solid fa-seedling"></i></div>
+              <h3>Learning &amp; Teamwork</h3>
+              <p>
+                My objective is to join a team where I can apply my technical foundation, grow into a
+                well-rounded software and DevOps engineer, and contribute to products people rely on.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Skills ================= -->
+      <section id="skills">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <span class="eyebrow">Skills</span>
+            <h2>Tools I work with</h2>
+            <p>A practical toolkit spanning programming, frontend, databases and DevOps.</p>
+          </div>
+
+          <div class="grid grid-3">
+            <div class="glass card" data-reveal>
+              <h3>Programming</h3>
+              <div style="margin-top: 1.25rem">
+                <div class="skill"><div class="skill-top"><span>C</span><span>85%</span></div><div class="bar"><i data-level="85"></i></div></div>
+                <div class="skill"><div class="skill-top"><span>Python</span><span>88%</span></div><div class="bar"><i data-level="88"></i></div></div>
+                <div class="skill"><div class="skill-top"><span>JavaScript</span><span>80%</span></div><div class="bar"><i data-level="80"></i></div></div>
+              </div>
+            </div>
+
+            <div class="glass card" data-reveal>
+              <h3>Frontend</h3>
+              <div style="margin-top: 1.25rem">
+                <div class="skill"><div class="skill-top"><span>HTML5</span><span>92%</span></div><div class="bar"><i data-level="92"></i></div></div>
+                <div class="skill"><div class="skill-top"><span>CSS3</span><span>88%</span></div><div class="bar"><i data-level="88"></i></div></div>
+                <div class="skill"><div class="skill-top"><span>Bootstrap</span><span>85%</span></div><div class="bar"><i data-level="85"></i></div></div>
+              </div>
+            </div>
+
+            <div class="glass card" data-reveal>
+              <h3>Database &amp; Tools</h3>
+              <div style="margin-top: 1.25rem">
+                <div class="skill"><div class="skill-top"><span>SQL</span><span>78%</span></div><div class="bar"><i data-level="78"></i></div></div>
+                <div class="skill"><div class="skill-top"><span>VS Code</span><span>92%</span></div><div class="bar"><i data-level="92"></i></div></div>
+              </div>
+            </div>
+
+            <div class="glass card" style="grid-column: span 3" data-reveal>
+              <h3>DevOps</h3>
+              <div class="grid grid-2" style="margin-top: 1.25rem">
+                <div>
+                  <div class="skill"><div class="skill-top"><span>Git</span><span>88%</span></div><div class="bar"><i data-level="88"></i></div></div>
+                  <div class="skill"><div class="skill-top"><span>GitHub</span><span>90%</span></div><div class="bar"><i data-level="90"></i></div></div>
+                  <div class="skill"><div class="skill-top"><span>Docker</span><span>80%</span></div><div class="bar"><i data-level="80"></i></div></div>
+                </div>
+                <div>
+                  <div class="skill"><div class="skill-top"><span>Azure DevOps</span><span>76%</span></div><div class="bar"><i data-level="76"></i></div></div>
+                  <div class="skill"><div class="skill-top"><span>CI/CD</span><span>82%</span></div><div class="bar"><i data-level="82"></i></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Education ================= -->
+      <section id="education">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <span class="eyebrow">Education</span>
+            <h2>Academic journey</h2>
+          </div>
+
+          <div class="timeline">
+            <div class="glass tl-item lift" data-reveal>
+              <p class="period">2023 – 2027</p>
+              <h3>Bachelor of Technology — Computer Science &amp; Engineering</h3>
+              <p>Tirumala Engineering College</p>
+              <span class="tag">CGPA 8.9 / 10</span>
+            </div>
+            <div class="glass tl-item lift" data-reveal>
+              <p class="period">2021 – 2023</p>
+              <h3>Intermediate (MPC)</h3>
+              <p>Oxford VIT Junior College</p>
+              <span class="tag">97%</span>
+            </div>
+            <div class="glass tl-item lift" data-reveal>
+              <p class="period">2020 – 2021</p>
+              <h3>Secondary School Certificate (SSC)</h3>
+              <p>TinyTots</p>
+              <span class="tag">10.0 GPA</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Experience ================= -->
+      <section id="experience">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <span class="eyebrow">Experience</span>
+            <h2>Where I've worked</h2>
+          </div>
+
+          <div class="grid grid-2">
+            <article class="glass card lift" data-reveal>
+              <p class="period" style="color: var(--muted-foreground); font-size: 0.8rem">Feb 2026 – Mar 2026</p>
+              <h3>DevOps Intern · CodeAlpha</h3>
+              <ul style="color: var(--muted-foreground); font-size: 0.9rem; line-height: 1.7">
+                <li>Worked with Git, GitHub, Docker, Gradle and CI/CD tooling across development and deployment workflows.</li>
+                <li>Integrated version control, containerization and build automation into a single CI/CD workflow.</li>
+                <li>Gained hands-on experience with continuous integration and continuous delivery practices.</li>
+              </ul>
+              <div>
+                <span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Docker</span><span class="tag">CI/CD</span><span class="tag">Gradle</span>
+              </div>
+            </article>
+
+            <article class="glass card lift" data-reveal>
+              <p class="period" style="color: var(--muted-foreground); font-size: 0.8rem">Sep 2025 – Oct 2025</p>
+              <h3>AI &amp; Machine Learning Intern · Vision Tech Pvt. Ltd.</h3>
+              <ul style="color: var(--muted-foreground); font-size: 0.9rem; line-height: 1.7">
+                <li>Learned core Artificial Intelligence and Machine Learning concepts through hands-on training.</li>
+                <li>Implemented basic machine learning models on sample datasets.</li>
+                <li>Performed data preprocessing and strengthened analytical problem-solving skills.</li>
+              </ul>
+              <div>
+                <span class="tag">Machine Learning</span><span class="tag">Data Preprocessing</span><span class="tag">Python</span><span class="tag">AI Fundamentals</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Projects ================= -->
+      <section id="projects">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <span class="eyebrow">Projects</span>
+            <h2>Things I've built</h2>
+          </div>
+
+          <div class="filters" data-reveal>
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="DevOps">DevOps</button>
+            <button class="filter" data-filter="Web">Web</button>
+          </div>
+
+          <div class="grid grid-2">
+            <article class="glass card lift project" data-category="DevOps" data-reveal>
+              <span class="tag">DevOps</span>
+              <h3 style="margin-top: 0.75rem">CI/CD Pipeline using Azure DevOps</h3>
+              <p>
+                An automated build, test and deployment pipeline built on Azure DevOps, applying
+                continuous integration and continuous delivery practices with containerized builds.
+              </p>
+              <div>
+                <span class="tag">Azure DevOps</span><span class="tag">Docker</span><span class="tag">GitHub</span><span class="tag">CI/CD</span>
+              </div>
+              <div class="links">
+                <a class="btn btn-primary" href="https://github.com/Harshi1904/CodeAlpha_CICD_Project" target="_blank" rel="noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                <a class="btn btn-ghost" href="https://github.com/Harshi1904/CodeAlpha_CICD_Project" target="_blank" rel="noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+              </div>
+            </article>
+
+            <article class="glass card lift project" data-category="Web" data-reveal>
+              <span class="tag">Web</span>
+              <h3 style="margin-top: 0.75rem">Personal Portfolio Website</h3>
+              <p>
+                A responsive personal portfolio showcasing skills, projects and certifications, with
+                interactive elements and a validated contact form.
+              </p>
+              <div>
+                <span class="tag">Responsive</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+              </div>
+              <div class="links">
+                <a class="btn btn-primary" href="https://github.com/Harshi1904/portfolio" target="_blank" rel="noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                <a class="btn btn-ghost" href="https://github.com/Harshi1904/portfolio" target="_blank" rel="noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Certifications ================= -->
+      <section id="certifications">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <span class="eyebrow">Certifications</span>
+            <h2>Credentials</h2>
+          </div>
+
+          <div class="grid grid-3">
+            <article class="glass card lift" data-reveal>
+              <div class="icon"><i class="fa-solid fa-certificate"></i></div>
+              <h3>Artificial Intelligence and Machine Learning</h3>
+              <p>Vision Tech Pvt. Ltd. · 2025</p>
+            </article>
+            <article class="glass card lift" data-reveal>
+              <div class="icon"><i class="fa-solid fa-atom"></i></div>
+              <h3>Quantum Fundamentals</h3>
+              <p>Amaravati Quantum Valley · 2026</p>
+            </article>
+            <article class="glass card lift" data-reveal>
+              <div class="icon"><i class="fa-solid fa-c"></i></div>
+              <h3>C Programming</h3>
+              <p>Infosys Springboard · 2025</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Achievements ================= -->
+      <section id="achievements">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <span class="eyebrow">Achievements</span>
+            <h2>Highlights</h2>
+          </div>
+
+          <div class="grid grid-3">
+            <article class="glass card lift" data-reveal>
+              <div class="icon"><i class="fa-solid fa-trophy"></i></div>
+              <h3>Internship Completion</h3>
+              <p>Successfully completed DevOps and AI/ML internships with hands-on project delivery.</p>
+            </article>
+            <article class="glass card lift" data-reveal>
+              <div class="icon"><i class="fa-solid fa-gears"></i></div>
+              <h3>DevOps Projects</h3>
+              <p>Built and documented an end-to-end CI/CD pipeline using Azure DevOps and Docker.</p>
+            </article>
+            <article class="glass card lift" data-reveal>
+              <div class="icon"><i class="fa-solid fa-graduation-cap"></i></div>
+              <h3>Academic Performance</h3>
+              <p>8.9 CGPA in B.Tech, 97% in Intermediate and a perfect 10 GPA in SSC.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Services ================= -->
+      <section id="services">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <span class="eyebrow">Services</span>
+            <h2>How I can help</h2>
+          </div>
+
+          <div class="grid grid-3">
+            <article class="glass card lift" data-reveal>
+              <div class="icon"><i class="fa-solid fa-globe"></i></div>
+              <h3>Website Development</h3>
+              <p>End-to-end responsive websites that load fast and look sharp on every screen.</p>
+            </article>
+            <article class="glass card lift" data-reveal>
+              <div class="icon"><i class="fa-solid fa-laptop-code"></i></div>
+              <h3>Frontend Development</h3>
+              <p>Accessible, component-driven interfaces with HTML, CSS, JavaScript and Bootstrap.</p>
+            </article>
+            <article class="glass card lift" data-reveal>
+              <div class="icon"><i class="fa-brands fa-python"></i></div>
+              <h3>Python Development</h3>
+              <p>Scripts, automation and small applications written in clean, maintainable Python.</p>
+            </article>
+            <article class="glass card lift" data-reveal>
+              <div class="icon"><i class="fa-solid fa-robot"></i></div>
+              <h3>DevOps Automation</h3>
+              <p>Git workflows, Docker images and CI/CD pipelines that make shipping routine.</p>
+            </article>
+            <article class="glass card lift" data-reveal>
+              <div class="icon"><i class="fa-solid fa-pen-ruler"></i></div>
+              <h3>Portfolio Design</h3>
+              <p>Personal branding sites for students and developers, ready to deploy anywhere.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Contact ================= -->
+      <section id="contact">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <span class="eyebrow">Contact</span>
+            <h2>Let's build something together</h2>
+            <p>Have a role, project or collaboration in mind? Send a message and I'll reply soon.</p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="glass card" data-reveal>
+              <h3>Contact information</h3>
+              <div class="info-row">
+                <i class="fa-solid fa-envelope" style="color: var(--primary)"></i>
+                <div><strong>Email</strong><br /><a href="mailto:harshichowdary19@gmail.com"><span>harshichowdary19@gmail.com</span></a></div>
+              </div>
+              <div class="info-row">
+                <i class="fa-solid fa-phone" style="color: var(--primary)"></i>
+                <div><strong>Phone</strong><br /><a href="tel:+916304776993"><span>+91 6304776993</span></a></div>
+              </div>
+              <div class="info-row">
+                <i class="fa-solid fa-location-dot" style="color: var(--primary)"></i>
+                <div><strong>Location</strong><br /><span>Narasaraopet, Palnadu District, Andhra Pradesh, India</span></div>
+              </div>
+              <a class="btn btn-primary" style="margin-top: 1rem" href="https://wa.me/916304776993" target="_blank" rel="noreferrer">
+                <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+              </a>
+
+              <iframe
+                class="map"
+                title="Map of Narasaraopet, Andhra Pradesh"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.google.com/maps?q=Narasaraopet,Andhra%20Pradesh,India&output=embed"
+              ></iframe>
+            </div>
+
+            <div class="glass card" data-reveal>
+              <form id="contact-form" novalidate>
+                <div class="grid grid-2">
+                  <div class="field">
+                    <label for="name">Name</label>
+                    <input id="name" name="name" type="text" placeholder="Your name" required />
+                  </div>
+                  <div class="field">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" placeholder="you@example.com" required />
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="subject">Subject</label>
+                  <input id="subject" name="subject" type="text" placeholder="What is this about?" required />
+                </div>
+                <div class="field">
+                  <label for="message">Message</label>
+                  <textarea id="message" name="message" placeholder="Tell me a bit more..." required></textarea>
+                </div>
+                <button class="btn btn-primary" type="submit"><i class="fa-solid fa-paper-plane"></i> Send message</button>
+                <p class="form-note" id="form-note">
+                  Submitting opens your email app with the message pre-filled. To send directly from
+                  the page, add your EmailJS keys in <code>assets/js/main.js</code>.
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= Footer ================= -->
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <p class="brand">Chandra Harshitha</p>
+            <p>Computer Science Engineering student building reliable software and automating the way it ships.</p>
+            <div class="socials">
+              <a class="icon-btn lift" href="https://github.com/Harshi1904" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a class="icon-btn lift" href="https://linkedin.com/in/Chandra-Harshitha" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a class="icon-btn lift" href="mailto:harshichowdary19@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+          </div>
+          <div>
+            <h4>Quick links</h4>
+            <ul>
+              <li><a href="#about">About</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Get in touch</h4>
+            <ul>
+              <li><a href="mailto:harshichowdary19@gmail.com">harshichowdary19@gmail.com</a></li>
+              <li><a href="tel:+916304776993">+91 6304776993</a></li>
+              <li><a href="assets/resume/Chandra-Harshitha-Resume.pdf" download>Download resume</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="copyright">© <span id="year"></span> Chandra Harshitha. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <div class="floating">
+      <a class="fab whatsapp" href="https://wa.me/916304776993" target="_blank" rel="noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      <button class="fab top" id="to-top" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
